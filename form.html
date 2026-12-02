@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A product review form page.">
+    <meta name="author" content="Khanya Nyathikazi">
+    <title>Form</title>
+
+    <link rel="stylesheet" href="styles/form.css">
+</head>
+<body>
+    <header>
+        Product Review
+    </header>
+    <main>
+        <form action="review.html" method="get">
+            <label for="product-name">Product Name</label>
+            <select name="product-name" id="product-name">
+                <option value="" disabled="disabled" selected>Select a Product</option>
+
+            </select>
+
+            <label>Overall Rating</label>
+            <div class="rating">
+                <input type="radio" name="stars" id="five" value="5" required><label for="five"></label>
+                <input type="radio" name="stars" id="four" value="4" required><label for="four"></label>
+                <input type="radio" name="stars" id="three" value="3" required><label for="three"></label>
+                <input type="radio" name="stars" id="two" value="2" required><label for="two"></label>
+                <input type="radio" name="stars" id="one" value="1" required><label for="one"></label>
+            </div>
+
+            <label for="date">Date of Installation</label>
+            <input type="date" name="date" id="date" required>
+
+            <legend>Which features did you find useful in the product <span>(Check all that apply)</span></legend>
+            <label><input type="checkbox" name="feature" id="durability" value="durability"> Durability</label>
+            <label><input type="checkbox" name="feature" id="ease" value="ease-of-use"> Ease of Use</label>
+            <label><input type="checkbox" name="feature" id="performance" value="performance"> Performance</label>
+            <label><input type="checkbox" name="feature" id="design" value="design"> Design</label>
+
+            <label for="review">Written Review <span>(Optional)</span></label>
+            <textarea name="review" id="review"></textarea>
+
+            <label for="name">Your Name <span>(Optional)</span></label>
+            <input type="text" name="name" id="name">
+
+            <input type="submit" value="Post Review">
+        </form>
+    </main>
+    <footer>
+        <p>
+            &copy;<span id="currentyear"></span> | Khanya Nyathikazi | South Africa
+        </p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
