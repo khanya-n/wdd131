@@ -89,7 +89,7 @@ legend {
 .rating input[type="radio"] {
     display: none;
     position: relative;
-    caret-color: rgba(0, 0, 0, 0);
+    caret-color: #00000000;
 }
 .rating > label {
     padding: 0;
@@ -99,7 +99,7 @@ legend {
 	font-size: 2.5rem;
 	display: flex;
 	align-items: center;
-	caret-color: rgba(0, 0, 0, 0);
+	caret-color: #00000000;
 }
 
 .rating > label:hover {
@@ -112,4 +112,15 @@ legend {
 
 .rating input:checked ~ label::before {
 	content: "\2605";
+}
+
+@media (min-width: 600px){
+    main {
+        margin: 0 auto;
+    }
+
+    input[type="text"],
+    input[type="submit"] {
+        height: 30px;
+    }
 }
