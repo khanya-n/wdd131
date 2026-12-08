@@ -1,0 +1,22 @@
+@media (min-width: 1200px){
+    header {
+        grid-template-columns: auto 1fr 2fr;
+    }
+
+    main {
+        grid-template-columns: 2fr 1fr ;
+    }
+    
+    nav {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    form {
+        height: fit-content;
+    }
+
+    #navButton {
+        display: none;
+    }
+}

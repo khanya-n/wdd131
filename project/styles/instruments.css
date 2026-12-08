@@ -13,6 +13,7 @@
 }
 
 body {
+    max-width: 1920px;
     font-family: "Valley Sans", sans-serif;
     font-weight: 300;
     color: var(--primary-colour);
@@ -20,7 +21,9 @@ body {
 }
 
 header,
-nav a {
+nav a,
+footer,
+footer a {
     background-color: var(--primary-colour);
     color: var(--page-colour);
     padding: var(--normal-size);
@@ -32,15 +35,21 @@ nav a {
 }
 
 nav {
+    display: none;
+}
+
+nav.open {
     display: flex;
-    justify-content: space-around;
+    flex-flow: column wrap;
+    margin: var(--small-size) auto;
 }
 
 a {
     text-decoration: none;
 }
 
-nav a:hover {
+nav a:hover ,
+footer a:hover {
     color: #ADFF2F;
 }
 
@@ -54,7 +63,7 @@ header img {
 
 header {
     display: grid;
-    grid-template-columns: 100px 1fr 2fr;
+    grid-template-columns: 100px 1fr 70px;
 }
 
 h1,
@@ -92,21 +101,48 @@ ul {
 div,
 form {
     padding: var(--normal-size);
-    margin: var(--normal-size);
+    margin: var(--normal-size) auto;
     border: 3px solid var(--dull-accent);
+
 }
 
 main {
     display: grid;
-    grid-template-columns: auto auto;
+    grid-template-columns: 1fr;
+    padding: var(--small-size);
 }
 
 form {
     padding: var(--small-size);
+    width: 80%;
+}
+
+label,
+input,
+select,
+textarea {
+    display: block;
+}
+
+label {
+    margin: var(--small-size);
+}
+
+input,
+select,
+textarea {
+    margin: var(--small-size) auto;
+    width: 90%;
+    padding: var(--small-size);
+}
+
+footer {
+    text-align: center;
 }
 
 .home-info {
     text-align: center;
+    width: 80%;
 }
 
 .types {
@@ -118,7 +154,17 @@ form {
     flex-flow: column wrap;
 }
 
-.type image {
-    max-width: 420px;
-    width: 70%;
+.type img {
+    width: 90%;
+    height: auto;
+    margin: var(--small-size) auto;
+    box-shadow: 2px 2px;
+}
+
+#navButton {
+    height: 50%;
+    background-color: var(--primary-colour);
+    color: var(--dull-accent);
+    border: 1px solid var(--dull-accent);
+    align-self: center;
 }
