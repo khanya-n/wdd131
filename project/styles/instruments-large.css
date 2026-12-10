@@ -16,6 +16,28 @@
         height: fit-content;
     }
 
+    .type-page {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .type-heading,
+    .type-description,
+    #guitars,
+    #guitars h4,
+    #guitars p,
+    #electrics  {
+        grid-column: 1/3;
+    }
+
+    #guitars {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #electrics {
+        width: 50%;
+    }
+
     #navButton {
         display: none;
     }

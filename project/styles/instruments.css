@@ -136,6 +136,10 @@ textarea {
     padding: var(--small-size);
 }
 
+li span {
+    font-weight: 400;
+}
+
 footer {
     text-align: center;
 }
@@ -159,6 +163,39 @@ footer {
     height: auto;
     margin: var(--small-size) auto;
     box-shadow: 2px 2px;
+}
+
+.instrument,
+.subtype {
+    padding: 2rem;
+}
+
+.instrument {
+    width: 70%;
+}
+
+.subtype {
+    width: 80%;
+}
+
+.subtype{
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+}
+
+.instrument > img {
+    width: 30%;
+    float: right;
+    margin: var(--normal-size);
+}
+
+.subtype  > img {
+    width: 90%;
+}
+
+.subtype h4 {
+    margin-top: var(--normal-size);
 }
 
 #navButton {

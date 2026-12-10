@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="styles/instruments.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Valley+Sans:wght@200..400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Valley+Sans:wght@200..500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/instruments.css">
     <link rel="stylesheet" href="styles/instruments-large.css">
 
@@ -20,17 +20,147 @@
     <header>
         <img src="images/logo.png" alt="The Instrument Guide logo">
         <h1>The Instrument Guide</h1>
+        <button id="navButton">☰</button>
         <nav>
             <a href="index.html">Home</a>
-            <a href="brass.html">Brass</a>
+            <a href="#">Brass</a>
             <a href="keyboards.html">Keyboards</a>
             <a href="#">Percussion</a>
             <a href="strings.html">String</a>
             <a href="#">Woodwind</a>
         </nav>
     </header>
-    <main>
-        <h2>String Instruments</h2>
+    <main class="type-page">
+        <h2 class="type-heading">String Instruments</h2>
+        <p class="type-description">
+            These are instruments that make sound via vibrating strings, that are stretched between two fixed points, in various ways (eg. plucking, strumming, bowing).
+            Some of these instruments have an acoustic version, that can be played as is, and an electric version, that needs to be played when connected to amplifiers
+            or speakers.
+        </p>
+        <div class="instrument" id="guitars">
+            <h3>Guitar</h3>
+            <p>
+                This instrument has a body that attaches to a neck, with strings that attach to a bridge on the body on one side and tuning pegs at the 
+                headstock, which is placed at the end of the neck. The neck has a fretboard, which has metal frets that help change the pitch of a string when it is
+                pressed on different parts of the fretboard. Guitar strings can either be plucked or picked, using fingers or a pick. The guitar typically has six
+                strings, and there are many guitars out there with more. This instrument can be used in many styles of music. Classical, acoustic and electric guitars
+                are the main types of guitars used around the world.
+            </p>
+            <div class="subtype">
+                <img src="images/classical-guitar.jpg" alt="A classical guitar" loading="lazy">
+                <h4>Classical Guitars</h4>
+                <p>
+                    These typically has nylon strings, a neck that is wide and flat & produces a soft and warm tone. They are playable with or without an amplifier.
+                    These are well-suited for classical music, bossa nova, flamenco and other styles of Latin music.
+                </p>
+            </div>
+            <div class="subtype">
+                <img src="images/acoustic-guitars.jpg" alt="Acoustic guitars" loading="lazy">
+                <h4>Acoustic Guitars</h4>
+                <p>
+                    These have steel strings, a narrower neck than classical guitars & they produce a brighter and louder tone. They can be played with or without 
+                    an amplifier as well. These are used mostly in folk and singer-songwriter music, but are capable of being used in various other styles due to
+                    the possible modifications one can make to its tone via effects pedals.
+                </p>
+            </div>
+            <div class="subtype" id="electrics">
+                <img src="images/electric-guitars.jpg" alt="Different types of electric guitars" loading="lazy">
+                <h4>Electric Guitars</h4>
+                <p>
+                    They have light, steel strings that sit closer to the neck of the guitar and are built with magnetic pickups under the strings which turn the
+                    vibration created by the strings into an electric signal. A connected amplifier then turns this signal into a sound. The wide range of
+                    amplifier settings and effects pedals available mean that there is a vast range of sounds that can be created from these guitars. This is why
+                    they can be used in most modern styles of music, from jazz to metal.
+
+                    There are 3 different types of electric guitars:
+                    <ul>
+                        <li>
+                            <span>Solid body:</span> These make very litle sound unplugged, mostly have bodies made entirely out of solid wood and are less likely to produce
+                            unwanted feedback at high volumes than the other types.
+                        </li>
+                        <li>
+                            <span>Semi-hollow body:</span> These are louder than solid body guitars when unplugged, their bodies have a solid middle and are hollow besides
+                            that, they have at least one sound hole, and are less prone to producing unwanted feedback that hollow body guitars. 
+                        </li>
+                        <li>
+                            <span>Hollow body:</span> These sound similar to acoustic guitars when unplugged as they (as well as the semi-hollow) have a warmer tone than a
+                            solid body guitar, and they have completely hollow bodies and sound holes.
+                        </li>
+                    </ul>
+                </p>
+            </div>
+        </div>
+        <div class="instrument">
+            <img src="images/bass-guitar.jpg" alt="A bass guitar" loading="lazy">
+            <h3>Bass Guitar</h3>
+            <p>
+                The bass guitar typically has 4 strings. These are tuned an octave lower than the four lowest strings of a guitar. Their main
+                function is to link the rhythm section to the main melody and harmonies of a song. This means that they are used in almost all styles of
+                modern music. There are acoustic basses as well as elctric basses and they are constructed similarly to acoustic and electric guitars. The
+                big difference is that bass guitar strings are thicker and longer & the neck of a bass guitar is wider and longer to accomodate them.
+            </p>
+        </div>
+        <div class="instrument">
+            <img src="images/banjo.jpg" alt="A banjo placed on a chair" loading="lazy">
+            <h3>Banjo</h3>
+            <p>
+                Banjos are built in a similar way to guitars, with some differences. The body of a banjo has a frame that has a thin membrane on top of it.
+                The back of the body is usually open, which helps gives the banjo its unique bright, twangy sound. They can have 4 or 5 strings, with 5
+                stringed banjos being more common. These are mostly used in bluegrass and more traditional country music.
+            </p>
+        </div>
+        <div class="instrument">
+            <img src="images/ukulele.jpg" alt="A ukulele leaned against the arm of a chair" loading="lazy">
+            <h3>Ukulele</h3>
+            <p>
+                Ukuleles are small and resemble guitars a lot. They have four nylon strings and typically produce a bright tone, which is emblematic
+                of the overall sound of Hawaiian music. It is one of the easiest string instruments to learn and has different varieties, with the soprano
+                ukulele being the most common.
+            </p>
+        </div>
+        <div class="instrument">
+            <img src="images/violin.jpg" alt="A violin laid on carpet" loading="lazy">
+            <h3>Violin</h3>
+            <p>
+                Violins are played using a bow and are small instruments that consist of a hollow body with a resonant chamber and this body attches to a
+                neck. The neck of a violin ends with the pegbox, where the tuning pegs are. The body has a bridge, two soundholes on the front and a
+                tailpiece with fine tuners. There are usually no frets on a violin & there are acoustic and electric versions of this instrument. They
+                are the highest pitched string instrument found in orchestras.
+            </p>
+        </div>
+        <div class="instrument">
+            <img src="images/viola.jpg" alt="A viola" loading="lazy">
+            <h3>Viola</h3>
+            <p>
+                This instrument is very similar to the violin, with the only difference being its slightly larger size and lower pitch. This makes it sound
+                a bit darker than the violin and is played the same way as a violin.
+            </p>
+        </div>
+        <div class="instrument">
+            <img src="images/cello.jpg" alt="A cello leaned against a chair" loading="lazy">
+            <h3>Cello</h3>
+            <p>
+                The cello is tuned an octave lower than the viola, also has 4 strings, and is much larger. It is usually played vertically while placed
+                between the legs when seated. Like the violin, it has no frets and has a similar build, aside from the big difference in size.
+            </p>
+        </div>
+        <div class="instrument">
+            <img src="images/double-bass.jpg" alt="A double bass placed beside a lamp" loading="lazy">
+            <h3>Double Bass</h3>
+            <p>
+                The double bass is the largest instrument that is played using a bow and has the lowest pitch of all the string instruments found in an
+                orchestra. Its 4 strings are tuned the same way as a bass guitar
+            </p>
+        </div>
+        <div class="instrument">
+            <img src="images/harp.jpg" alt="A harp being played" loading="lazy">
+            <h3>Harp</h3>
+            <p>
+                Harps do not have necks, unlike most stringed instruments. The strings are all placed at an angle to the harp's soundboard and each string's
+                pitch can only be changed using levers or pedals. They are mostly used in classical music but have been sampled in different styles of music.
+            </p>
+        </div>
+        
     </main>
     <footer>
         <a href="references.html">References</a>
